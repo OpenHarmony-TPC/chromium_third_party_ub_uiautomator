@@ -78,7 +78,5 @@ used to filter file path.
                     desc="" />
             </filefilter>
         </filefilterlist>
-        
-
     </oatconfig>
 </configuration>
