@@ -76,6 +76,8 @@ used to filter file path.
             <filefilter name="defaultFilter">
                 <filteritem type="filepath" name="README.OpenSource"
                     desc="" />
+                <filteritem type="filepath" name="ub-uiautomator.jar"
+                    desc="" />
             </filefilter>
         </filefilterlist>
     </oatconfig>
