@@ -1,18 +1,11 @@
 [
     {
-        "Name": "chromium_third_party_ub_uiautomator",                   # 上游开源软件名全称
-        "License": "Apache-2.0"  ,   # 上游开源软件中包含的许可证信息
-        "License File": "LICENSE"  ,   # 许可证所在文件路径
+        "Name": "ub_uiautomator",           
+        "License": "Apache-2.0"  ,   
+        "License File": "LICENSE"  ,   
         "Version Number": "00270549ce3161ae72ceb24712618ea28b4f9434",
-        "Upstream URL": "https://chromium.googlesource.com/chromium/third_party/ub-uiautomator.git@00270549ce3161ae72ceb24712618ea28b4f9434",   # 上游软件包发布地址
-        "Description": "第三方软件ub-uiautomator"           # 开源软件功能描述
-    },
-    {
-        "Name": "chromium_third_party_ub_uiautomator",                   # 上游开源软件名全称
-        "License": "GPLStyleLicense" ,  # 上游开源软件中包含的许可证信息
-        "License File": "LICENSE"  ,   # 许可证所在文件路径
-        "Version Number": "00270549ce3161ae72ceb24712618ea28b4f9434",
-        "Upstream URL": "https://chromium.googlesource.com/chromium/third_party/ub-uiautomator.git@00270549ce3161ae72ceb24712618ea28b4f9434",   # 上游软件包发布地址
-        "Description": "第三方软件ub-uiautomator"           # 开源软件功能描述
-    },
+        "Owner": "jinchanggang@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/chromium/third_party/ub-uiautomator.git@00270549ce3161ae72ceb24712618ea28b4f9434",  
+        "Description": "第三方软件ub-uiautomator,Android官方推出的安卓应用界面自动化测试工具，是理想的针对APK进行自动化功能回归测试的利器"        
+    }
 ]
