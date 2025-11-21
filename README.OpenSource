@@ -4,7 +4,7 @@
         "License": "Apache-2.0",
         "License File": "LICENSE",
         "Version Number": "00270549ce3161ae72ceb24712618ea28b4f9434",
-        "Owner": "jinchanggang@huawei.com",
+        "Owner": "huamengzheng@huawei.com",
         "Upstream URL": "https://chromium.googlesource.com/chromium/third_party/ub-uiautomator.git@00270549ce3161ae72ceb24712618ea28b4f9434",
         "Description": "第三方软件ub-uiautomator,Android官方推出的安卓应用界面自动化测试工具，是理想的针对APK进行自动化功能回归测试的利器"
     }
